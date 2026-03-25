@@ -1,0 +1,5 @@
+﻿  test.cpp
+C:\Users\PC\Desktop\CppCodeRepo\MemoryPool\common.hpp(136,22): warning C4334: “<<”: 32 位移位的结果被隐式转换为 64 位(是否希望进行 64 位移位?)
+  (编译源文件“test.cpp”)
+  
+  MemoryPool.vcxproj -> C:\Users\PC\Desktop\CppCodeRepo\MemoryPool\x64\Debug\MemoryPool.lib

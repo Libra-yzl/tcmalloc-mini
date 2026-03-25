@@ -1,0 +1,6 @@
+.vs/
+ipch/
+*.ipch
+bin/
+obj/
+*.exe

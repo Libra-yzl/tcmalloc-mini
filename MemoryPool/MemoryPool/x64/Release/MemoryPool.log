@@ -1,0 +1,10 @@
+﻿  test.cpp
+C:\Users\PC\Desktop\CppCodeRepo\MemoryPool\common.hpp(136,22): warning C4334: “<<”: 32 位移位的结果被隐式转换为 64 位(是否希望进行 64 位移位?)
+  (编译源文件“test.cpp”)
+  
+  正在生成代码
+  417 of 437 functions (95.4%) were compiled, the rest were copied from previous compilation.
+    399 functions were new in current compilation
+    2 functions had inline decision re-evaluated but remain unchanged
+  已完成代码的生成
+  MemoryPool.vcxproj -> C:\Users\PC\Desktop\CppCodeRepo\MemoryPool\x64\Release\MemoryPool.exe
